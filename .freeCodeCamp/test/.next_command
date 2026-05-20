@@ -135,3 +135,7 @@ git push -u origin main
 git pull --rebase origin main
 git push -u origin main
 git add .
+git commit -m "Initial commit"
+git pull --rebase origin main
+git init
+git add .
